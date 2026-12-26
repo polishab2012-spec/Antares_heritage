@@ -1,0 +1,19 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url('../fonts/Nunito/Nunito-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+#t-text{
+    font-family: "Nunito";
+    color: rgb(227, 173, 254);
+    text-align: center;  /* ← нормальное центрирование */
+    margin: 0;
+    width: 100%;
+}
+
+
+

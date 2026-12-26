@@ -1,0 +1,219 @@
+/* star-test.css — стили для теста Звёздная семья */
+
+#test-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 10px 0;
+}
+
+#test-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#test-header .opisan {
+    width: 100%;
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+#question-counter {
+    color: #33107e;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#question-box {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 25px 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin: 15px 0;
+}
+
+#question-box h3 {
+    font-size: 24px;
+    color: #230e4e;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.option-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 18px;
+    background: #f8f4ff;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: "Noto Sans", Arial, sans-serif;
+    font-size: 18px;
+    color: #1a1a2e;
+}
+
+.option-label:hover {
+    background: #ede4ff;
+    border-color: #d000ff;
+}
+
+.option-label input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #d000ff;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.option-label.selected {
+    background: #ede4ff;
+    border-color: #d000ff;
+}
+
+#test-footer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+#test-footer button {
+    padding: 12px 30px;
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#next-btn {
+    background: linear-gradient(135deg, #33107e, #230e4e);
+    color: white;
+}
+
+#next-btn:hover {
+    background: linear-gradient(135deg, #d000ff, #33107e);
+    transform: scale(1.02);
+}
+
+#prev-btn {
+    background: #e0d6f2;
+    color: #33107e;
+}
+
+#prev-btn:hover {
+    background: #d0c0e8;
+}
+
+/* Результат */
+.result-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.result-avatar {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.result-name {
+    font-family: "Nunito", sans-serif;
+    font-size: 32px;
+    color: #230e4e;
+    margin: 10px 0;
+}
+
+.result-desc {
+    font-family: "Noto Sans", Arial, sans-serif;
+    font-size: 20px;
+    color: #333;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+.result-quote {
+    font-family: "Comic Sans MS", cursive;
+    font-style: italic;
+    color: #d000ff;
+    font-size: 1.2em;
+    border-left: 4px solid #d000ff;
+    padding-left: 20px;
+    margin: 20px auto;
+    background: rgba(208, 0, 255, 0.05);
+    border-radius: 10px;
+    padding: 15px 25px;
+    max-width: 600px;
+}
+
+.restart-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #d000ff, #33107e);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Nunito", sans-serif;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.restart-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 15px rgba(208, 0, 255, 0.3);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    #question-box {
+        padding: 15px 18px;
+    }
+    #question-box h3 {
+        font-size: 20px;
+    }
+    .option-label {
+        font-size: 16px;
+        padding: 10px 14px;
+    }
+    .result-name {
+        font-size: 26px;
+    }
+    .result-desc {
+        font-size: 17px;
+    }
+    #test-footer {
+        flex-direction: column;
+        align-items: center;
+    }
+    #test-footer button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+.result-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #d000ff;
+    box-shadow: 0 4px 15px rgba(208, 0, 255, 0.3);
+    transition: 0.3s;
+}
+
+.result-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(208, 0, 255, 0.5);
+}

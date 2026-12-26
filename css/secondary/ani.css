@@ -1,0 +1,29 @@
+/* --- АНИРА --- */
+#img {
+    border: 5px solid #9966cc;
+}
+
+header {
+    background: linear-gradient(110deg, #5e2f8c 0%, #9966cc 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #5e2f8c 0%, #9966cc 100%);
+}
+
+#t-text {
+    color: #ddccee;
+}
+
+p {
+    color: #2b1540;
+}
+
+h2 {
+    color: #6f37a6;
+}
+
+/* ссылок нет */
+a{
+    color: #330c59;
+}

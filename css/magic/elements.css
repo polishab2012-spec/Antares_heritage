@@ -1,0 +1,112 @@
+.element-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.element-card {
+    background: rgba(255, 215, 0, 0.05);
+    border: 1px solid #ffd700;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.element-card:hover {
+    background: rgba(255, 215, 0, 0.15);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+}
+
+.element-icon {
+    font-size: 2.5em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.element-card h4 {
+    color: #ffd700;
+    margin: 5px 0;
+}
+
+.element-card p {
+    color: #c0c0c0;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Цвета для основных стихий */
+.fire { border-color: #ff4500; }
+.water { border-color: #1e90ff; }
+.earth { border-color: #8b4513; }
+.air { border-color: #87ceeb; }
+.sun { border-color: #ffd700; }
+.moon { border-color: #c0c0c0; }
+.light { border-color: #ffffe0; }
+.dark { border-color: #4a004a; }
+
+/* Цвета для составных стихий */
+.lava { border-color: #ff6a00; }
+.nature { border-color: #228b22; }
+.crystal { border-color: #b0c4de; }
+.weather { border-color: #00bfff; }
+.ice { border-color: #00ffff; }
+.energy { border-color: #ffff00; }
+.acid { border-color: #7fff00; }
+.steel { border-color: #708090; }
+.melody { border-color: #dda0dd; }
+.space { border-color: #8b008b; }
+.void { border-color: #000000; }
+.time { border-color: #c0c0c0; }
+
+/* Таблица */
+.element-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: rgba(255, 215, 0, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.element-table th {
+    background: rgba(255, 215, 0, 0.2);
+    color: #ffd700;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ffd700;
+}
+
+.element-table td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.element-table tr:hover {
+    background: rgba(255, 215, 0, 0.05);
+}
+
+/* Интересные факты */
+.facts-list {
+    padding-left: 20px;
+}
+
+.facts-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+strong {
+    color: #ffd700;
+}
+
+
+a.name{
+    font-family: "Nunito";
+}
+td{
+    font-family: "Comic Sans MS";
+    letter-spacing: 0.2em;
+}

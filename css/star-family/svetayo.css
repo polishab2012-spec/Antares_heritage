@@ -1,0 +1,33 @@
+/* --- УНИКАЛЬНЫЕ ЦВЕТА ДЛЯ СВЕТАЙО --- */
+
+header {
+    background: linear-gradient(0deg, #230e4e 0%, #33107e 100%);
+}
+
+footer {
+    background: linear-gradient(180deg, #2b0c6a 0%, #19053a 100%);
+}
+
+#img{
+    border: 5px solid rgb(134, 0, 167);
+}
+
+#t-text {
+    color: rgb(227, 173, 254);
+}
+
+p {
+    color: #230e4e;
+}
+
+h2 {
+    color: #431998;
+}
+
+a.links {
+    color: #ae12eb;
+}
+
+a {
+    color: #390a53;
+}

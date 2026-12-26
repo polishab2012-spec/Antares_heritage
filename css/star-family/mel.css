@@ -1,0 +1,27 @@
+/* --- МЕЛИССА --- */
+#img {
+    border: 5px solid rgb(0, 92, 197);
+}
+
+header {
+    background: linear-gradient(110deg, #0a2569 0%, #1989e4 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #0a2569 0%, #1989e4 100%);
+}
+
+#t-text {
+    color: rgb(173, 204, 254);
+}
+
+p {
+    color: #0e224e;
+}
+
+h2 {
+    color: #194e98;
+}
+a{
+    color: #072043;
+}

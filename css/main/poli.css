@@ -1,0 +1,27 @@
+/* --- ПОЛИНА --- */
+#img {
+    border: 5px solid #ca0147;
+}
+
+header {
+    background: linear-gradient(110deg, #650124 0%, #fe236f 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #650124 0%, #fe236f 100%);
+}
+
+#t-text {
+    color: #ffaac8;
+}
+
+p {
+    color: #4e0e31;
+}
+
+h2 {
+    color: #981948;
+}
+a{
+    color:#9e0037
+}

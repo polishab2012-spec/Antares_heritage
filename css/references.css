@@ -1,0 +1,85 @@
+/* Сброс box-sizing, чтобы рамки и отступы не ломали ширину */
+* {
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #240c7b;
+    font-family: "Nunito", sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin: 0 0 15px 0; /* Добавлен отступ снизу */
+    word-wrap: break-word; /* Чтобы длинные слова переносились и не ломали сетку */
+
+}
+h3 {
+    color: #4000c1;
+    font-family: "Nunito", sans-serif;
+    font-size: 17px;
+    text-align: center;
+    margin: 10px; /* Добавлен отступ снизу */
+    word-wrap: break-word; /* Чтобы длинные слова переносились и не ломали сетку */
+
+}
+
+h2 a {
+    color: #3c15ca;
+    font-family: "Nunito", sans-serif;
+    font-size: 20px;
+    text-decoration: none; /* Убрал подчеркивание для аккуратности (по желанию) */
+}
+
+/* Стили для внутренних карточек (дочерних div внутри .container) */
+
+.container img {
+    /* Убираем жесткие 400px, делаем картинку адаптивной */
+    width: 400px;
+    height: auto;
+    border: 5px solid #450077;
+    border-radius: 10%;
+    margin: 20px;
+    
+}
+
+#outer {
+    margin-left: 20px;
+    margin-right: 20px; /* Добавил правый отступ для симметрии */
+}
+.container{
+    display: flex;
+    align-items: center;
+}
+.photos {
+
+    /* auto-fit лучше подходит для карточек, чтобы они заполняли пустое место */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 16px;
+    padding: 20px;
+    align-items: center;
+    width: 100%;
+}
+
+.section{
+    display: flex;
+}
+
+video{
+    width: 550px;
+    border-radius: 20px;
+    border: 2px solid #240c7b;
+    margin: 20px;
+}
+
+#back{
+    color: #d000ff;
+    position: absolute;
+    font-size: 30px;
+    left: 10px;
+    top: 120px;
+}
+
+#header-back{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

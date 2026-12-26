@@ -1,0 +1,28 @@
+/* --- КЛАРИЯ --- */
+#img {
+    border: 5px solid rgb(138, 197, 0);
+}
+
+header {
+    background: linear-gradient(110deg, #60690a 0%, #c9e419 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #60690a 0%, #c9e419 100%);
+}
+
+#t-text {
+    color: rgb(242, 254, 173);
+}
+
+p {
+    color: #3f4e0e;
+}
+
+h2 {
+    color: #659819;
+}
+
+a{
+    color: #283f04;
+}

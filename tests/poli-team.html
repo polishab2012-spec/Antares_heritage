@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кто ты из команды Полины? — Наследие Антареса</title>
+    <link rel="stylesheet" href="../main.css">
+    <link rel="stylesheet" href="../css/tests/poli-team.css">
+    <script src="../js/poli-team.js" defer></script>
+</head>
+<body>
+    <header>
+        <div id="title">
+            <a href="../index.html"><img src="../assets/images/icon.jpg" alt="icon" id="logo"></a>
+            <div id="header-back">
+                <a href="tests-main.html" ><h2 id="back">Назад</h2></a>
+                <h1 id="t-text">👥 Кто ты из команды Полины?</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="outer">
+            <div id="right">
+                <h2>Разделы</h2>
+                <nav>
+                    <ul>
+                        <li><a href="poli-team.html" class="other">Команда Полины</a></li>
+                        <li><a href="star-family-test.html" class="other">Звёздная Семья</a></li>
+                    </ul>
+                </nav>
+                <div class="empty"></div>
+            </div>
+
+            <div id="container">
+                <div id="test-container">
+                    <div id="test-header">
+                        <p class="opisan">Ответь на несколько вопросов, и мы узнаем, кто из компании Полины тебе ближе по характеру!</p>
+                        <p class="opisan" id="question-counter">Вопрос 1 из <span id="total-questions">6</span></p>
+                    </div>
+
+                    <div id="question-box">
+                        <!-- Вопросы будут вставлены сюда JS -->
+                    </div>
+
+                    <div id="result-box" style="display: none;">
+                        <!-- Результат будет показан здесь -->
+                    </div>
+
+                    <div id="test-footer">
+                        <button id="prev-btn" style="display: none;">← Назад</button>
+                        <button id="next-btn" class="test-button">Далее →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="left"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Наследие Антареса. Все права защищены</p>
+    </footer>
+
+    <script src="team-test.js"></script>
+</body>
+</html>

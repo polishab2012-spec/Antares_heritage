@@ -1,0 +1,28 @@
+/* --- ЛАРВИЯ --- */
+#img {
+    border: 5px solid rgb(137, 18, 0);
+}
+
+header {
+    background: linear-gradient(110deg, #69130a 0%, #e44519 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #69170a 0%, #e42319 100%);
+}
+
+#t-text {
+    color: rgb(254, 213, 173);
+}
+
+p {
+    color: #4e290e;
+}
+
+h2 {
+    color: #984519;
+}
+
+a {
+    color: #4e0f08;
+}

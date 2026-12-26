@@ -1,0 +1,27 @@
+/* --- МЕРИАН --- */
+#img {
+    border: 5px solid rgb(0, 197, 161);
+}
+
+header {
+    background: linear-gradient(110deg, #0a695c 0%, #19e4b8 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #0a695c 0%, #19e4b8 100%);
+}
+
+#t-text {
+    color: rgb(173, 254, 245);
+}
+
+p {
+    color: #0e4e48;
+}
+
+h2 {
+    color: #199883;
+}
+a{
+    color:#0b5145
+}

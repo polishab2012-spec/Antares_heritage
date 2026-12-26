@@ -1,0 +1,33 @@
+/* --- УНИКАЛЬНЫЕ ЦВЕТА ДЛЯ СЕЛЕСТИНЫ --- */
+
+header {
+    background: linear-gradient(110deg, #694e0a 0%, #e4ab19 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #694e0a 0%, #e4ab19 100%);
+}
+
+#img {
+    border: 5px solid rgb(197, 164, 0);
+}
+
+#t-text {
+    color: rgb(254, 234, 173);
+}
+
+p {
+    color: #4e400e;
+}
+
+h2 {
+    color: #987219;
+}
+
+a.links {
+    color: #ebae12;
+}
+
+a {
+    color: #53430a;
+}

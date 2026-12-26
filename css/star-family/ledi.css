@@ -1,0 +1,27 @@
+/* --- ЛЕДИЯ --- */
+#img {
+    border: 5px solid rgb(0, 164, 197);
+}
+
+header {
+    background: linear-gradient(110deg, #0a5c69 0%, #19e1e4 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #0a5c69 0%, #19e1e4 100%);
+}
+
+#t-text {
+    color: rgb(173, 251, 254);
+}
+
+p {
+    color: #0e4a4e;
+}
+
+h2 {
+    color: #198998;
+}
+a{
+    color: #043134;
+}

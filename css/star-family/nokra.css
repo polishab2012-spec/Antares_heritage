@@ -1,0 +1,27 @@
+/* --- НОКРА --- */
+#img {
+    border: 5px solid #c36f1b;
+}
+
+header {
+    background: linear-gradient(110deg, #3b2008 0%, #c97b23 100%);
+}
+
+footer {
+    background: linear-gradient(30deg, #3b2008 0%, #c97b23 100%);
+}
+
+#t-text {
+    color: #e78b29;
+}
+
+p {
+    color: #3c2107;
+}
+
+h2 {
+    color: #765211;
+}
+a{
+    color: #3a2309;
+}
